@@ -4,6 +4,8 @@
   <a href="#model-card">Model card</a> · <a href="#inside-the-head">Internals</a> · <a href="#training-history">History</a> · <a href="#evaluations">Projects</a> · <a href="mailto:devharal777@gmail.com">Email</a>
 </p>
 
+<img src="./contributions.svg" width="100%" alt="My GitHub contributions over the past year" />
+
 ## Model card
 
 This profile is documented the way I’d document a model.
@@ -105,9 +107,7 @@ flowchart LR
 - Tends to open the library source when the docs say “it just works”.
 - Knowledge cutoff: none. Still learning.
 
-## Live signals
-
-<img src="./snake.svg" width="100%" alt="Snake eating my contribution graph" />
+## Project map
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=devharal&mode=light" />
