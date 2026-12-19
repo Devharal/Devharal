@@ -4,7 +4,6 @@
   <a href="#model-card">Model card</a> · <a href="#inside-the-head">Internals</a> · <a href="#training-history">History</a> · <a href="#evaluations">Projects</a> · <a href="mailto:devharal777@gmail.com">Email</a>
 </p>
 
-<img src="./contributions.svg" width="100%" alt="My GitHub contributions over the past year" />
 
 ## Model card
 
