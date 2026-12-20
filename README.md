@@ -14,7 +14,7 @@ This profile is documented the way I’d document a model.
 | Model | `dev-haral-1.0` |
 | Base | Mechanical Engineering, IIT Mandi |
 | Fine-tuned on | Data Science (minor, IIT Mandi) |
-| Deployed at | Xenvolt AI, as Data Scientist |
+| Deployed at | Xenvolt AI, as AI Engineer |
 | Current focus | LLM inference and intelligent systems |
 | Licence | Open to good problems |
 
