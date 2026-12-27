@@ -4,14 +4,25 @@
   <a href="#model-card">Model card</a> · <a href="#inside-the-head">Internals</a> · <a href="#training-history">History</a> · <a href="#evaluations">Projects</a> · <a href="mailto:devharal777@gmail.com">Email</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/devharal/devharal/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/devharal/devharal/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/devharal/devharal/output/github-snake.svg" />
-</picture>
+
+<h2 align="center">GitHub Activity</h2>
+
+<p align="center">
+  <img
+    src="./metrics.svg"
+    width="100%"
+    alt="GitHub Metrics Dashboard"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=devharal&theme=github-compact&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
+</p>
+
 
 
 ## Model card
